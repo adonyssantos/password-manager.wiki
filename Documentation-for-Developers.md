@@ -148,6 +148,15 @@ passwords.map(password => {
 
 _This code create a object with the passwords grouped by folders in the client side, that can be used in to show the passwords in an components._
 
+Also, the user can:
+
+- POST a new password with his userId
+- PUT a password with his userId
+- DELETE a password with his userId
+- POST a new folder with his userId
+- PUT a folder with his userId
+- DELETE a folder with his userId
+
 ## Components
 
 ### PasswordsFolder
