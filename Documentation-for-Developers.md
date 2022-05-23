@@ -10,7 +10,7 @@ This is a React TypeScript project made with clean architecture standard.
 * React Router DOM
 * Redux
 * Material UI
-
+* Jest
 
 ## Run Locally
 
