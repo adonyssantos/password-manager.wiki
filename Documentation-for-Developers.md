@@ -5,6 +5,7 @@ This is a React TypeScript project made with clean architecture standard.
 * React (Frontend)
 * Firebase (Backend as Service)
 * Git and GitHub (Version control)
+* Husky, lint-staged, Prittier and eslint (Dev dependencies)
 * Vite
 * TypeScript
 * React Router DOM
