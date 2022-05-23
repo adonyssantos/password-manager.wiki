@@ -10,7 +10,7 @@ This is a React TypeScript project made with clean architecture standard.
 - TypeScript
 - React Router DOM
 - Material UI
-- Bcryptjs
+- [Bcryptjs](https://www.abeautifulsite.net/posts/hashing-passwords-with-nodejs-and-bcrypt)
 - Jest
 
 ## Run Locally
