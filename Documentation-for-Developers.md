@@ -8,7 +8,6 @@ This is a React TypeScript project made with clean architecture standard.
 * Vite
 * TypeScript
 * React Router DOM
-* Redux
 * Material UI
 * Jest
 
