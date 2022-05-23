@@ -2,15 +2,15 @@ This is a React TypeScript project made with clean architecture standard.
 
 **Technologies:**
 
-* React (Frontend)
-* Firebase (Backend as Service)
-* Git and GitHub (Version control)
-* Husky, lint-staged, Prittier and eslint (Dev dependencies)
-* Vite
-* TypeScript
-* React Router DOM
-* Material UI
-* Jest
+- React (Frontend)
+- Firebase (Backend as Service)
+- Git and GitHub (Version control)
+- Husky, lint-staged, Prettier and eslint (Dev dependencies)
+- Vite
+- TypeScript
+- React Router DOM
+- Material UI
+- Jest
 
 ## Run Locally
 
@@ -37,7 +37,6 @@ Start the server
 ```bash
   npm run start
 ```
-
 
 ## Environment Variables
 
