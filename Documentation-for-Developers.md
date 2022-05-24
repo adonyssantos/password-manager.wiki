@@ -9,6 +9,7 @@ This is a React TypeScript project made with clean architecture standard.
 - Vite
 - TypeScript
 - React Router DOM
+- Recoil
 - Material UI
 - [Bcryptjs](https://www.abeautifulsite.net/posts/hashing-passwords-with-nodejs-and-bcrypt)
 - [Crypto-js](https://www.npmjs.com/package/crypto-js)
