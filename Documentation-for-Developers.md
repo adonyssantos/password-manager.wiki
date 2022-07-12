@@ -129,22 +129,39 @@ With the password and folders of the user in the frontend, the frontend can make
 **Example:**
 
 ```ts
-// the password group by folders
-const passwordGroupByFolders = {};
 
-// for each item in folders create a key in the passwordGroupByFolders object
-folders.map(folder => {
-  passwordGroupByFolders[folder.id] = [];
+// the password group by folders
+const passwordGroupByFolders = [
+  {
+    id: 'default',
+    name: 'Default',
+    userRef: 'u1',
+    passwords: [],
+  },
+];
+
+// for each item in folders create a object in passwordGroupByFolders array
+folders.forEach(folder => {
+  const folderObj = {
+    id: folder.id,
+    name: folder.name,
+    userRef: folder.userRef,
+    passwords: [],
+  };
+  passwordGroupByFolders.push(folderObj);
 });
 
-// for each item in passwords, if the folderId is not null, add the item to the array of passwords in the folderId key
-passwords.map(password => {
-  if (password.folderId) {
-    passwordGroupByFolders[password.folderId].push(password);
-  }
-
-  if (!password || !password.folderId) {
-    passwordGroupByFolders['default'].push(password);
+// for each item in passwords, if the folderId is not null, add the item to the array of passwords in the folderId key in passwordGroupByFolders array, else add the item to the array of passwords in the default key in passwordGroupByFolders array
+passwords.forEach(password => {
+  if (password.folderRef) {
+    // if a folderRef contain a value that is not in the folders array, add the password to the default folder else add the password to the folderRef key in passwordGroupByFolders array
+    if (!folders.find(folder => folder.id === password.folderRef)) {
+      passwordGroupByFolders[0].passwords.push(password);
+    } else {
+      passwordGroupByFolders.find(folder => folder.id === password.folderRef).passwords.push(password);
+    }
+  } else {
+    passwordGroupByFolders[0].passwords.push(password);
   }
 });
 ```
