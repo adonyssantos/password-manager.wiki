@@ -1,15 +1,16 @@
 
 # Password Manager
 
-A simple password manager.
+The mini project consists of a full stack web application based on a password manager, a password manager is an application that allows users to store and generate their passwords safely in one place using React, Firebase and Git.
 
 ## Features
 
-- Login with Email and Password
-- Register with Email and Password
-- Keep your passwords encrypted
-- Sort passwords by categories or folders
-- Generate a secure password
+- Login with Email and Password.
+- Register with Email and Password.
+- Keep your passwords encrypted.
+- Sort passwords by categories or folders.
+- Generate a secure password.
+- Responsive and minimalist design.
 
 ## Demo
 
