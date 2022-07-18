@@ -33,7 +33,7 @@ A simple password manager.
 ## How it works
 
 - When creating your account, you must use a username or email that is not registered and your master password must contain a minimum of 15 characters, among those characters it must have at least 2 numbers, 2 symbols and 1 capital letter.
-- When you create your account a "Default" folder will be created without any password inside, you can start creating all the passwords and folder you want by clicking in the (+) blue button at the bottom right.
+- When you create your account a "Default" folder will be created without any password inside, you can start creating all the passwords and folder you want by clicking in the (➕) blue button at the bottom right.
 - If you delete a folder with passwords inside, these passwords will be moved to the "Default" folder. Note that the "Default" folder cannot be deleted.
 - The user can update the information of a password or folder by clicking on the pencil button (✏️) that is to the left of each folder or password.
 - The user can delete a password or a folder by clicking on the trash button (🗑️) that is to the left of each folder or password and it will show you a confirmation dialog. Note that you cannot recover a password or folder once it has been deleted.
@@ -47,13 +47,13 @@ A simple password manager.
 
 Here are some related projects
 
-[Todo List](https://github.com/adonyssantos/cic-evaluation-app)
-
+-[Todo List](https://github.com/adonyssantos/cic-evaluation-app)
+- [Flask Portfolio](https://github.com/adonyssantos/python-flask-website)
 
 ## Authors
 
 - [@adonyssantos](https://www.github.com/adonyssantos)
-
+- [@luisprooc](https://github.com/luisprooc)
 
 ## License
 
