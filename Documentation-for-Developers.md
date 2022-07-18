@@ -2,34 +2,33 @@ This is a React TypeScript project made with clean architecture standard.
 
 **Technologies:**
 
-- React (Frontend)
-- Firebase (Backend as Service)
-- Git and GitHub (Version control)
-- Husky, lint-staged, Prettier and eslint (Dev dependencies)
-- Vite
-- TypeScript
-- React Router DOM
-- Recoil
-- Material UI
-- [Bcryptjs](https://www.abeautifulsite.net/posts/hashing-passwords-with-nodejs-and-bcrypt)
-- [Crypto-js](https://www.npmjs.com/package/crypto-js)
-- Jest
+- React (Frontend).
+- Firebase (Backend as Service).
+- Git and GitHub (Version control).
+- Husky, lint-staged, Prettier and eslint (Dev dependencies).
+- Vite.
+- TypeScript.
+- React Router DOM.
+- Recoil.
+- Material UI.
+- [Bcryptjs](https://www.abeautifulsite.net/posts/hashing-passwords-with-nodejs-and-bcrypt).
+- [Crypto-js](https://www.npmjs.com/package/crypto-js).
 
 ## Run Locally
 
-1. Clone the project
+1. Clone the project.
 
 ```bash
   git clone https://github.com/adonyssantos/password-manager.git
 ```
 
-2. Go to the project directory
+2. Go to the project directory.
 
 ```bash
   cd password-manager
 ```
 
-3. Install dependencies
+3. Install dependencies.
 
 ```bash
   npm install
@@ -37,7 +36,7 @@ This is a React TypeScript project made with clean architecture standard.
 
 4. Setup your `.env` file using `.env.example` like reference.
 
-To run this project, you will need to add the following environment variables to your .env file
+To run this project, you will need to add the following environment variables to your `.env` file.
 
 ```env
 # filename: .env
@@ -50,19 +49,19 @@ VITE_FIREBASE_MESSAGING_SENDER_ID=
 VITE_FIREBASE_APP_ID=
 ```
 
-5. Start the Firebase Emulators
+5. Start the Firebase Emulators.
 
 ```bash
   npm run emulators
 ```
 
-6. Start the server
+6. Start the React server.
 
 ```bash
   npm run start
 ```
 
-7. Open the development server in `http://localhost:3000/`
+7. Open the development server in `http://localhost:3000/`.
 
 ## Others scripts
 
