@@ -1,1 +1,1 @@
-This is an Open Source project made by Adonys Santos
+This is an Open Source project made by Adonys Santos.
