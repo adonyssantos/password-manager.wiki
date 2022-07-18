@@ -17,52 +17,54 @@ This is a React TypeScript project made with clean architecture standard.
 
 ## Run Locally
 
-Clone the project
+1. Clone the project
 
 ```bash
   git clone https://github.com/adonyssantos/password-manager.git
 ```
 
-Go to the project directory
+2. Go to the project directory
 
 ```bash
   cd password-manager
 ```
 
-Install dependencies
+3. Install dependencies
 
 ```bash
   npm install
 ```
 
-Start the server
-
-```bash
-  npm run start
-```
-
-## Environment Variables
+4. Setup your `.env` file using `.env.example` like reference.
 
 To run this project, you will need to add the following environment variables to your .env file
 
 ```env
 # filename: .env
 NODE_ENV=development
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
 ```
 
-## Deployment
-
-To deploy this project run
+5. Start the Firebase Emulators
 
 ```bash
-  npm run deploy
+  npm run emulators
 ```
 
+6. Start the server
+
+```bash
+  npm run start
+```
+
+7. Open the development server in `http://localhost:3000/`
+
 ## Others scripts
-
-### `npm run test`
-
-Run the tests with Jest.
 
 ### `npm run lint`
 
