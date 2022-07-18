@@ -47,7 +47,7 @@ A simple password manager.
 
 Here are some related projects
 
--[Todo List](https://github.com/adonyssantos/cic-evaluation-app)
+- [Todo List](https://github.com/adonyssantos/cic-evaluation-app)
 - [Flask Portfolio](https://github.com/adonyssantos/python-flask-website)
 
 ## Authors
