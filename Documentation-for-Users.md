@@ -1,7 +1,7 @@
 
 # Password Manager
 
-The mini project consists of a full stack web application based on a password manager, a password manager is an application that allows users to store and generate their passwords safely in one place using React, Firebase and Git.
+A simple password manager to store and generate their passwords safely in one place.
 
 ## Features
 
