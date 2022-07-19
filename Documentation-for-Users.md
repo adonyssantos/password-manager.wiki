@@ -41,12 +41,9 @@ A simple password manager to store and generate their passwords safely in one pl
 - The user's session ends once you exit the app. So you have to re-login with your account to see your passwords and folder.
 - When you log out using the "Sign Out" button and log back in, you are redirected to the path you were on prior to logging out. Also, if you enter a specific route and you are not logged in, it redirects you to the login route and after logging in, it redirects you to the route you entered.
 
-
-
-
 ## Related
 
-Here are some related projects
+Here are some related projects.
 
 - [Todo List](https://github.com/adonyssantos/cic-evaluation-app)
 - [Flask Portfolio](https://github.com/adonyssantos/python-flask-website)
@@ -59,4 +56,3 @@ Here are some related projects
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
-
